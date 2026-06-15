@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+easyocr
+opencv-python-headless
+numpy
+pandas
